@@ -1,0 +1,39 @@
+
+/* Main application */
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content */
+
+main {
+  flex: 1;
+  width: 100%;
+  min-height: 70vh;
+  padding: 20px;
+  background-color: #f5f9fc;
+}
+
+/* Common headings */
+
+h1 {
+  color: #087f8c;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+p {
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+  main {
+    padding: 15px;
+  }
+}

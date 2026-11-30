@@ -1,0 +1,175 @@
+
+.services-page {
+  font-family: Arial, sans-serif;
+  color: #263b50;
+}
+
+/* Header */
+.service-header {
+  background: linear-gradient(120deg, #075985, #0ea5e9);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.service-header h1 {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.service-header p {
+  font-size: 19px;
+}
+
+/* Introduction */
+.service-intro {
+  text-align: center;
+  padding: 45px 12%;
+}
+
+.service-intro h2,
+.service-list h2 {
+  color: #087eae;
+  font-size: 30px;
+}
+
+.service-intro p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* Service List */
+.service-list {
+  background: #f0f9ff;
+  padding: 50px 8%;
+  text-align: center;
+}
+
+.service-subtitle {
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.service-box {
+  background: white;
+  padding: 30px 22px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.service-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.13);
+}
+
+.service-icon {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.service-box h3 {
+  color: #087eae;
+  font-size: 21px;
+}
+
+.service-box p {
+  color: #666;
+  line-height: 1.7;
+  min-height: 80px;
+}
+
+.service-box span {
+  color: #07865c;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Benefits */
+.service-benefits {
+  padding: 50px 8%;
+  text-align: center;
+}
+
+.service-benefits h2 {
+  color: #087eae;
+  font-size: 28px;
+}
+
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.benefit-grid div {
+  background: #f0f9ff;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.benefit-grid h3 {
+  color: #087eae;
+}
+
+.benefit-grid p {
+  color: #555;
+}
+
+/* Contact */
+.service-contact {
+  background: #123b5d;
+  color: white;
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.service-contact h2 {
+  font-size: 30px;
+}
+
+.service-contact p {
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.service-contact button {
+  background: #0ea5e9;
+  color: white;
+  border: none;
+  padding: 14px 30px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.service-contact button:hover {
+  background: #0284c7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .service-grid,
+  .benefit-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .service-grid,
+  .benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-header h1 {
+    font-size: 32px;
+  }
+}
